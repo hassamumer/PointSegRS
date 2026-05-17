@@ -1,0 +1,11 @@
+{
+  "_comment": "Populated after running: python train.py --run-experiments",
+  "unet_ratio_0.0001": {"best_miou": null},
+  "unet_ratio_0.0005": {"best_miou": null},
+  "unet_ratio_0.001": {"best_miou": null},
+  "unet_ratio_0.01": {"best_miou": null},
+  "deeplabv3plus_ratio_0.0001": {"best_miou": null},
+  "deeplabv3plus_ratio_0.0005": {"best_miou": null},
+  "deeplabv3plus_ratio_0.001": {"best_miou": null},
+  "deeplabv3plus_ratio_0.01": {"best_miou": null}
+}
